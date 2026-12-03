@@ -4,7 +4,11 @@
              x:Class="Quiz.MainPage">
 
     <VerticalStackLayout>
-        <!--nothing here yet :P-->
+        <Image x:Name="Image"/>
+        <Label Text="Które to schronisko?" x:Name="Question"/>
+        <RadioButton Content="Na rysiance" x:Uid="1"/>
+        <RadioButton Content="Na Wielkiej Raczy" x:Uid="2"/>
+        <RadioButton Content="Na Wielkiej Rycerzowej" x:Uid="3"/>
     </VerticalStackLayout>
 
 </ContentPage>
