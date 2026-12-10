@@ -3,14 +3,34 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Quiz.MainPage">
 
-    <VerticalStackLayout Background="#2E7CB8">
-        <Image x:Name="Image" HorizontalOptions="Center" Source="zad1.jpg" Margin="10, 20"/>
-        <Label Text="Które to schronisko?" x:Name="Question" TextColor="White" FontSize="Large" HorizontalOptions="Center"/>
-        <RadioButton Content="Na rysiance" x:Uid="1" TextColor="White" FlowDirection="LeftToRight"/>
-        <RadioButton Content="Na Wielkiej Raczy" x:Uid="2" TextColor="White" FlowDirection="LeftToRight"/>
-        <RadioButton Content="Na Wielkiej Rycerzowej" x:Uid="3" TextColor="White" FlowDirection="LeftToRight"/>
+    <Grid Background="#2E7CB8" Padding="10" RowSpacing="8">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="220" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
 
-        <Button Text="DALEJ" Clicked="Next_Quiz" TextColor="White" HorizontalOptions="Center"/>
-    </VerticalStackLayout>
+        <Image x:Name="Image" Grid.Row="0" Source="zad1.jpg" Aspect="AspectFit"
+               HorizontalOptions="Center" VerticalOptions="Center" />
+        
+        
+        <Label Text="Które to schronisko?" x:Name="Question" Grid.Row="1"
+               TextColor="White" FontSize="Large" HorizontalOptions="Center" />
+        
+        
+        <RadioButton Content="Na rysiance" x:Name="Answer1" Grid.Row="2"
+                     TextColor="White" FlowDirection="LeftToRight" />
+        <RadioButton Content="Na Wielkiej Raczy" x:Name="Answer2" Grid.Row="3"
+                     TextColor="White" FlowDirection="LeftToRight" />
+        <RadioButton Content="Na Wielkiej Rycerzowej" x:Name="Answer3" Grid.Row="4"
+                     TextColor="White" FlowDirection="LeftToRight" />
+        
+        
+        <Button Text="DALEJ" Clicked="Next_Quiz" Grid.Row="5" TextColor="White"
+                HorizontalOptions="Center" VerticalOptions="Start" />
+    </Grid>
 
 </ContentPage>
