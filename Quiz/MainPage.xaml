@@ -18,7 +18,7 @@
         
         
         <Label Text="Które to schronisko?" x:Name="Question" Grid.Row="1"
-               TextColor="White" FontSize="Large" HorizontalOptions="Center" />
+               TextColor="White" FontSize="28" HorizontalOptions="Center" />
         
         
         <RadioButton Content="Na rysiance" x:Name="Answer1" Grid.Row="2"
@@ -31,6 +31,9 @@
         
         <Button Text="DALEJ" Clicked="Next_Quiz" Grid.Row="5" TextColor="White"
                 HorizontalOptions="Center" VerticalOptions="Start" />
+        
+        <Label x:Name="ScoreLabel" Grid.Row="5" TextColor="White" FontSize="20"
+               HorizontalOptions="Center" VerticalOptions="End" />
     </Grid>
 
 </ContentPage>

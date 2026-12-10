@@ -17,8 +17,9 @@ namespace Quiz
         public (string Question, int CorrectAnswer)[] questions =
         {
             ("Które to schronisko?", 2),
+            ("W oddali są widoczne", 3),
             ("Zwierzę na zdjęciu to", 1),
-            ("W oddali są widoczne", 3)
+            ("Czy to Mount Everest?", 2)
         };
 
         public (string ans1, string ans2, string ans3)[] answers =
@@ -27,13 +28,15 @@ namespace Quiz
             "Na Wielkiej Raczy",
             "Na Wielkiej Rycerzowej"),
 
+            ("Himalaje",
+            "Alpy",
+            "Tatry"),
+
             ("owczarek",
             "wilk",
             "kozica"),
 
-            ("Himalaje",
-            "Alpy",
-            "Tatry")
+            ("Tak","Nie","Nie wiem")
         };
 
         private void Next_Quiz(object sender, EventArgs e)
@@ -52,9 +55,10 @@ namespace Quiz
             }
 
 
-            if (currentQuestion == 3)
+            if (currentQuestion == 4)
             {
                 currentQuestion = 1;
+                points = 0;
             }
             else { currentQuestion++; }
 
@@ -68,6 +72,7 @@ namespace Quiz
             Answer1.IsChecked = false;
             Answer2.IsChecked = false;
             Answer3.IsChecked = false;
+            ScoreLabel.Text = $"Punkty: {points}";
         }
     }
 }
