@@ -76,3 +76,6 @@ namespace Quiz
         }
     }
 }
+
+
+//niemiałem poprawnego gita ustawionego :)
