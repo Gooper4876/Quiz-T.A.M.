@@ -9,6 +9,9 @@
             InitializeComponent();
         }
 
-        
+        private void Next_Quiz(object sender, EventArgs e)
+        {
+
+        }
     }
 }

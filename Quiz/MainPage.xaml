@@ -3,12 +3,14 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Quiz.MainPage">
 
-    <VerticalStackLayout>
-        <Image x:Name="Image"/>
-        <Label Text="Które to schronisko?" x:Name="Question"/>
-        <RadioButton Content="Na rysiance" x:Uid="1"/>
-        <RadioButton Content="Na Wielkiej Raczy" x:Uid="2"/>
-        <RadioButton Content="Na Wielkiej Rycerzowej" x:Uid="3"/>
+    <VerticalStackLayout Background="#2E7CB8">
+        <Image x:Name="Image" HorizontalOptions="Center" Source="zad1.jpg" Margin="10, 20"/>
+        <Label Text="Które to schronisko?" x:Name="Question" TextColor="White" FontSize="Large" HorizontalOptions="Center"/>
+        <RadioButton Content="Na rysiance" x:Uid="1" TextColor="White" FlowDirection="LeftToRight"/>
+        <RadioButton Content="Na Wielkiej Raczy" x:Uid="2" TextColor="White" FlowDirection="LeftToRight"/>
+        <RadioButton Content="Na Wielkiej Rycerzowej" x:Uid="3" TextColor="White" FlowDirection="LeftToRight"/>
+
+        <Button Text="DALEJ" Clicked="Next_Quiz" TextColor="White" HorizontalOptions="Center"/>
     </VerticalStackLayout>
 
 </ContentPage>
